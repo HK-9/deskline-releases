@@ -4,6 +4,24 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.7.0] - 2026-12-28
+
+### Added
+
+- While the bar is hidden, a small dot in its corner shows the battery: green when charged, amber at half and red when low. A ring around it means it is charging, and a low battery makes it bigger. Clicks go through it. You can switch it off under Bar in Settings, or in the bar's right-click menu.
+
+### Changed
+
+- The icons on the bar all look the same size.
+- With a low battery, only the icon on the bar is orange. The percentage keeps the colour of the other text.
+
+### Fixed
+
+- A click on an empty part of the bar or on the dock closes an open panel or Start too, not only a click on another window.
+- When Windows brings its own taskbar back, Deskline hides it again at once. Before, it could stay for up to a minute.
+- Deskline could crash while starting, when several programs announced their tray icons at once.
+- Quitting or turning off Deskline from its menu could hang for some seconds, crash, and start it again.
+
 ## [0.6.0] - 2026-12-27
 
 ### Added
