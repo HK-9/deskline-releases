@@ -4,6 +4,24 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.6.0] - 2026-12-27
+
+### Added
+
+- Show the desktop from the bottom right corner of the screen. Rest the pointer there and the desktop shows through, with an outline where each window is. Click to minimise everything, and again to bring it back. You can switch it off under Dock in Settings, and it is in the right-click menus too.
+
+### Changed
+
+- Everything moves smoothly now, in step with your screen: panels and Start come out of the bar and dock and go back there, highlights fade, switches and sliders glide, apps on the dock make room for each other, and a new look blends in.
+- New right-click menus with icons and colours of the looks. They open beside the bar or dock instead of behind it, close when you click anywhere else, work with the keyboard, and stay open while you try out settings.
+- Settings keeps names and controls close together in a wide window.
+- Changing the look, icon size or what the dock shows no longer rebuilds the bar and dock.
+
+### Fixed
+
+- Panels, Start and menus close when you click elsewhere, also when Windows had not given them the keyboard.
+- A window that changed its title could close an open panel.
+
 ## [0.5.1] - 2026-12-27
 
 ### Fixed
