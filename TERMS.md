@@ -49,4 +49,6 @@ Your permission to use Deskline ends if you break these terms. You must then sto
 
 ## 9. Changes
 
-New versions of Deskline may come with updated terms. The terms supplied with a version are the ones that apply to it.
+Deskline can download and install new versions of itself. You can switch this off when installing and in Settings.
+
+New versions may come with updated terms. The terms supplied with a version are the ones that apply to it.

@@ -23,7 +23,7 @@ The setup is not signed yet, so Windows may warn you before it runs. To check th
 Get-FileHash .\Deskline-Setup-x.y.z.exe
 ```
 
-To update, run a newer setup. Your settings are kept.
+Deskline keeps itself up to date from version 0.5.0 on: it installs new versions while you are away from the PC, and only ones signed by us. You can have it ask first or never look, under Updates in Settings. To update an older version, run a newer setup. Your settings are kept.
 
 ## Go back to standard Windows
 
@@ -31,7 +31,7 @@ Right-click the bar and choose **Turn off and use standard Windows**. To remove 
 
 ## Privacy
 
-Deskline has no account, no ads and no tracking. It goes online only for what you ask for: the weather, if you enter a city, sends that city's name to [Open-Meteo](https://open-meteo.com); lyrics, if you turn them on, send the title and artist to [LRCLIB](https://lrclib.net); and checking for updates asks GitHub. Web searches from Start open in your browser.
+Deskline has no account, no ads and no tracking. It goes online only for what you ask for: the weather, if you enter a city, sends that city's name to [Open-Meteo](https://open-meteo.com); lyrics, if you turn them on, send the title and artist to [LRCLIB](https://lrclib.net). Web searches from Start open in your browser. Once a day it asks GitHub whether there is a newer version, which you can switch off.
 
 ## Terms
 

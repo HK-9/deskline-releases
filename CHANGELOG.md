@@ -4,6 +4,17 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-27
+
+### Added
+
+- Deskline keeps itself up to date. Once a day it asks GitHub for a newer version, downloads it, and installs it while you are away from the PC, never during a fullscreen app or over a metered connection. The clock says so afterwards, and a click shows what is new.
+- Choose Automatic, Tell me or Off under Updates in Settings, or while installing. **Update now** there and in the bar's menu installs at once.
+
+### Security
+
+- Every release is signed with a key of our own. Deskline installs nothing by itself unless the signature is right.
+
 ## [0.4.0] - 2026-12-27
 
 ### Added
