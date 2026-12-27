@@ -4,6 +4,23 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-27
+
+### Added
+
+- The setup asks you to tick that you accept the terms and conditions, and only then goes on. You can read them with the arrow keys, or open them in your browser.
+- The terms and conditions have [a page of their own](https://hk-9.github.io/deskline-releases/terms/), which you can print or save.
+- Pick light or dark while installing, not only the look.
+
+### Changed
+
+- A new setup in five steps: welcome, terms, look, options and install. It says where Deskline goes and how much space it needs, shows real progress, and a picture beside the steps wears the look you pick.
+- The setup says so when you are about to install the same version again or go back to an older one.
+
+### Fixed
+
+- Closing the setup halfway through installing can no longer leave two versions mixed.
+
 ## [0.3.0] - 2026-12-27
 
 ### Added

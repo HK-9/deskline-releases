@@ -15,7 +15,7 @@ A bar, a dock and a Start menu of your own for Windows 10 and 11.
 ## Install
 
 1. Download `Deskline-Setup-x.y.z.exe` from the [latest release](https://github.com/HK-9/deskline-releases/releases/latest).
-2. Run it, read the terms and pick your look. It installs for your Windows account only and needs no administrator rights.
+2. Run it, accept the terms and pick your look. It installs for your Windows account only and needs no administrator rights.
 
 The setup is not signed yet, so Windows may warn you before it runs. To check that your download is the original, compare its SHA-256 with the one in the release notes:
 
@@ -35,6 +35,6 @@ Deskline has no account, no ads and no tracking. It goes online only for what yo
 
 ## Terms
 
-Deskline is free but not open source. Reverse engineering and redistribution are not allowed. See the [terms and conditions](TERMS.md). What changed in each version is in the [changelog](CHANGELOG.md).
+Deskline is free but not open source. Reverse engineering and redistribution are not allowed. See the [terms and conditions](https://hk-9.github.io/deskline-releases/terms/). What changed in each version is in the [changelog](CHANGELOG.md).
 
 Found a problem? [Open an issue](https://github.com/HK-9/deskline-releases/issues).
