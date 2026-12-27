@@ -4,6 +4,33 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-27
+
+### Added
+
+- Tray icons on the bar, with their own menus and double-clicks. A panel lists all of them, and a pin keeps the ones you want in sight.
+- A Start button on the dock. Right-click it for system tools. You can switch it off.
+- A dock that hides now stays while nothing is in its way: it shows on the desktop and slides away when a window needs the space.
+- Win key shortcuts: Win+A for the dashboard, C calendar, S search, X power, B tray icons, V copied text and comma for settings.
+- Names when you rest the pointer on a symbol on the bar.
+- Notifications on the bar, with a panel to open or clear them. Also with Win+N.
+- Lyrics that follow the song, in the Sound panel and on the whole screen. Off until you turn them on in Settings, because title and artist are sent to lrclib.net.
+- A wallpaper picker, from the dashboard or with Win+W.
+- A look that takes its colours from your wallpaper.
+- A colour picker with a loupe, on the dashboard. A click copies the colour.
+- Notes for days in the calendar.
+- Four effects for icons on the dock: still, lift, wave and grow.
+- Dashboard links can be changed in Settings.
+- Copied pictures are remembered along with text: the last six.
+- The brightness slider also moves monitors on a cable, if they support it.
+- A compact Start menu, without the list of all apps.
+- A button in Settings that checks for updates.
+
+### Fixed
+
+- A damaged settings file brings back your last working settings instead of the defaults.
+- No empty strip is left at the bottom of the screen when another desktop shell had already hidden the taskbar.
+
 ## [0.1.0] - 2026-12-27
 
 ### Added

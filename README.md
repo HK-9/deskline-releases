@@ -4,7 +4,7 @@
 
 A bar, a dock and a Start menu of your own for Windows 10 and 11.
 
-**[Download the latest version](https://github.com/HK-9/deskline-releases/releases/latest)**, free of charge.
+**[Download Deskline](https://hk-9.github.io/deskline-releases/)**, free of charge, or see [every release](https://github.com/HK-9/deskline-releases/releases).
 
 - **Bar:** clock, music, network, volume and battery, each with its own panel. Full width or floating.
 - **Dock:** your apps on a line, with one segment for every open window. It can replace the Windows taskbar.
@@ -31,7 +31,7 @@ Right-click the bar and choose **Turn off and use standard Windows**. To remove 
 
 ## Privacy
 
-Deskline has no account, no ads and no tracking. It goes online only for the weather, if you enter a city, which sends that city's name to [Open-Meteo](https://open-meteo.com). Web searches from Start open in your browser.
+Deskline has no account, no ads and no tracking. It goes online only for what you ask for: the weather, if you enter a city, sends that city's name to [Open-Meteo](https://open-meteo.com); lyrics, if you turn them on, send the title and artist to [LRCLIB](https://lrclib.net); and checking for updates asks GitHub. Web searches from Start open in your browser.
 
 ## Terms
 
