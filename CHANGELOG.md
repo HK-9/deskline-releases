@@ -4,6 +4,26 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.8.0] - 2026-12-28
+
+### Added
+
+- The island: the clock in the middle of the bar is alive now. It shows the cover of the song that is playing and a running focus timer, and grows to tell you about the volume, a new song, charging, notifications and the end of a timer. Dots say that an app is using the microphone (orange) or the camera (green), and it tells you which one. Every part opens what it shows: the cover the music controls, the date the calendar, a countdown its timer. In the open island, the cover brings the player to the front. Scroll on it for the volume. The song has moved there from the right side of the bar. With an auto-hiding bar it comes out by itself and goes back. You can switch it off under Bar in Settings, or in the bar's right-click menu.
+- The dock shows what your apps are doing. An app that wants your attention glows like a pane of glass, and a hidden dock comes out for a moment to show it. The line under an app fills while it works, a light runs along it when nobody knows how long it takes, and it turns orange if something failed. Badges such as the one of Teams are on the icon, and a number counts the notifications of apps without one. You can switch it off under Dock in Settings.
+- Right-click an app on the dock for the files it opened last.
+- A slider for the keyboard light, in the battery panel and on the dashboard. It settles on the steps that the keyboard has, and Auto lets the laptop choose. For now on Lenovo laptops with a light that has several steps; it does not appear on others.
+- The dock can be set up apart from the bar: its own look, light or dark colours, shape and translucency. It keeps the look you have now until you change it, under Dock in Settings or in the right-click menu.
+- An icon on the bar opens the Microsoft Store. The Store can also be pinned to the dock from Settings. Each has its own switch.
+
+### Changed
+
+- For a browser, the bar shows its name instead of the title of the open tab. A website installed as an app shows its own name.
+
+### Fixed
+
+- Tray icons that change often, such as those that show a state, are up to date. Deskline missed nearly half of their changes.
+- Start and an auto-hiding dock stay open while you use the menu of an app that you right-clicked there.
+
 ## [0.7.0] - 2026-12-28
 
 ### Added
