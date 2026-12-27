@@ -4,6 +4,12 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-27
+
+### Added
+
+- The clock makes room for what just changed: the volume, a new song, the charger, a low battery or a notification. It slides back after a moment, and a click opens the matching panel. You can switch it off under Clock in Settings.
+
 ## [0.2.0] - 2026-12-27
 
 ### Added
