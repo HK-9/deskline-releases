@@ -4,6 +4,12 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-27
+
+### Fixed
+
+- With **Hide until needed** on for the dock, Windows could show the message "A toolbar is already hidden on this side of your screen" again and again, until the PC stopped responding. Deskline no longer causes that message, and never repeats a request that Windows refused.
+
 ## [0.5.0] - 2026-12-27
 
 ### Added
