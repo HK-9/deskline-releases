@@ -4,6 +4,27 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-28
+
+### Added
+
+- Click the music in the island, the dashboard or the Sound panel to go to where it plays: the player, an installed web app such as YouTube Music, or the browser with the tab that plays. A player without a window is opened again.
+
+### Changed
+
+- An auto-hiding dock stays out when an app calls for attention. Looking at that app puts its light out; the dock hides again when no other app is calling and the pointer has left.
+- The dashboard to-do list stays the same height as tasks are added. Scroll through every task, edit or delete a row, and use its checkbox to strike through or reopen it. Collapse or expand the list, and Deskline remembers that choice. Keyboard navigation and a visible Add or Save button make entry easier; a failed save keeps your draft for retry.
+- Dashboard bookmarks show recognisable icons beside their names, without fetching anything from the web.
+- Volume, brightness and keyboard light have clearer sliders with visible handles and direct feedback when dragged. The battery panel uses the same controls.
+- The dashboard shows your profile more clearly and gives processor, memory and disk usage separate circular readings, rather than looking like more sliders.
+
+### Fixed
+
+- The bar shows the name of the app in front, not the document, chat or page it has open.
+- Deskline stays first in the taskbar order when Explorer moves its own hidden taskbar forward, so fewer tray and dock signals are missed.
+- The native taskbar stays hidden when the replacement dock is auto-hidden and the bar moves between the top and bottom of the screen.
+- To-do items no longer stop being accepted after 50 tasks. Deskline flushes its memory before replacing the file and does not overwrite a memory file it could not read, keeping existing tasks and calendar notes safe.
+
 ## [0.8.0] - 2026-12-28
 
 ### Added
