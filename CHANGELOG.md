@@ -4,6 +4,31 @@ What changes for people who use Deskline. Versions follow [Semantic Versioning](
 
 ## [Unreleased]
 
+## [0.9.1] - 2026-12-31
+
+### Added
+
+- Optional Pocket shelf above the dock stages local file references, links and text by explicit drag. Pin items for the session or drag them into compatible apps, without moving source files.
+- Set, change or remove global shortcuts in Settings. Deskline leaves them unassigned until you choose; duplicate or unavailable combinations are rejected.
+
+- Switch between Work, Personal and Gaming from the bar menu or Settings. Each remembers its own bar, dock, appearance and pins; the layout you have now stays in Personal, while tasks and other personal settings are shared.
+- Choose which apps can call for attention in the dock, set quiet hours (including overnight), or keep Gaming quiet. Fullscreen apps are never interrupted. Badges and progress remain available; right-click an app to choose whether it can reveal a hidden dock.
+
+- Customize volume, battery and notification indicators: show their icon and percentage or count independently in Settings.
+
+- Edit, add, remove and reorder saved dashboard links directly from its new Edit links action.
+
+### Changed
+
+- The task composer sits above the list for quicker keyboard-first entry. Battery status colors apply to the glyph alone, with readable neutral percentage text.
+
+- Dock notifications reuse calculated badge and attention information during animations instead of scanning the same records on every frame.
+
+### Fixed
+
+- Deskline no longer overrides Windows-key combinations or intercepts ordinary letters after a missed key release. The lone Win-key replacement is now opt-in.
+- An app pinned from Start, such as GitHub Copilot, could show twice on the dock. Its glow then stayed after opening the app, and kept an auto-hiding dock out. Clicking an icon now always puts its glow out.
+
 ## [0.9.0] - 2026-12-28
 
 ### Added
